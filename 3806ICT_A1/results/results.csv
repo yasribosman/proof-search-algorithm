@@ -1,0 +1,1541 @@
+dataset,formula,baseline_results,baseline_steps,baseline_time,duplicate_results,duplicate_steps,duplicate_time,ordering_results,ordering_steps,ordering_time,improved_results,improved_steps,improved_time
+datasets/structuredset.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/structuredset.txt,(A & B) -> A,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/structuredset.txt,(A & B) -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/structuredset.txt,A -> (A | B),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/structuredset.txt,B -> (A | B),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/structuredset.txt,(A -> B) -> (~B -> ~A),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/structuredset.txt,((A -> B) & (B -> C)) -> (A -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/structuredset.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/structuredset.txt,((A | B) & (~A)) -> B,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/structuredset.txt,((A -> B) & A) -> B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/stresstest.txt,((A | B) & (A | B)) -> (A | B),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/stresstest.txt,((A | B) & (A | B) & (A | B)) -> (A | B),True,5,0.0,True,5,0.0,True,4,0.0,True,4,0.0
+datasets/stresstest.txt,((A -> B) & (A -> B) & A) -> B,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/stresstest.txt,((A -> B) & (B -> C) & (C -> D) & A) -> D,True,8,0.0,True,8,0.0,True,7,0.0,True,7,0.0
+datasets/stresstest.txt,(((A & B) | (A & B)) -> A),True,4,0.0,True,3,0.0,True,4,0.0,True,3,0.0
+datasets/stresstest.txt,((A & B) & (C & D)) -> (A & C),True,7,0.0,True,7,0.0,True,7,0.0,True,7,0.0
+datasets/stresstest.txt,((A & B) & (C & D) & (E & F)) -> A,True,4,0.0,True,4,0.0,True,5,0.0,True,5,0.0
+datasets/stresstest.txt,((A | B) & (C | D) & (E | F)) -> (A | B),True,12,0.0,True,12,0.0,True,12,0.0,True,12,0.0
+datasets/stresstest.txt,(((A | B) & (A | B)) & (A | B)) -> (A | B),True,5,0.0,True,5,0.0,True,4,0.0,True,4,0.0
+datasets/stresstest.txt,((A -> B) & (A -> B) & (A -> B) & A) -> B,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/duplicates.txt,(A & A) -> A,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/duplicates.txt,(A | A) -> A,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/duplicates.txt,((A & A) & A) -> A,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/duplicates.txt,((A | A) | A) -> A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/duplicates.txt,((A -> B) & (A -> B)) -> (A -> B),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/duplicates.txt,((A -> B) & (A -> B) & (A -> B)) -> (A -> B),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/duplicates.txt,((A & B) & (A & B)) -> A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/duplicates.txt,((A | B) & (A | B)) -> (A | B),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/duplicates.txt,((A -> B) & (A -> B) & A) -> B,True,4,0.0009992122650146484,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/duplicates.txt,(((A & A) & A) & A) -> A,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A & B,False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/easy.txt,A -> B,False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/easy.txt,(A | B),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0010037422180175781,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.001058340072631836,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0013921260833740234,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0010144710540771484,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0011591911315917969,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0012140274047851562,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0005419254302978516,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0014653205871582031,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0013992786407470703,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0010113716125488281,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0009984970092773438
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0010001659393310547,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.00099945068359375,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0009984970092773438
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0013208389282226562
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.00141143798828125
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,~~C -> C,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,D -> (E -> D),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,(E & F) -> (E | A),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,F -> (F & F),True,2,0.0,True,2,0.0,True,2,0.001104116439819336,True,2,0.0
+datasets/easy.txt,A -> A,True,1,0.0,True,1,0.0,True,1,0.0,True,1,0.0
+datasets/easy.txt,B & C -> B,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,C & D -> D,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,D -> D | E,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F -> E | F,True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/easy.txt,F & A -> A & F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/easy.txt,A | B -> B | A,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/easy.txt,B -> ~~B,True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,A & B,False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/medium.txt,A -> B,False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/medium.txt,(A | B),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0013895034790039062,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0014157295227050781,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.001241445541381836,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0011801719665527344
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0010123252868652344,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0010142326354980469
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0013246536254882812,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0014674663543701172,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0014314651489257812,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0011851787567138672,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.00144195556640625
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0014979839324951172
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0014688968658447266,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0013895034790039062,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0012209415435791016,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0010495185852050781,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0010085105895996094,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0009853839874267578,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0010001659393310547
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0010001659393310547,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.001485586166381836,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0010104179382324219
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0010225772857666016,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0010187625885009766,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0014603137969970703
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0013120174407958984,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.001001596450805664,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0009992122650146484,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0009996891021728516
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0009846687316894531,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0010139942169189453
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0012636184692382812,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0010118484497070312,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0013439655303955078,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.001016378402709961,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0010097026824951172
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.001008749008178711
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C -> D) & (C -> E)) -> (C -> (D & E)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(D -> (E -> F)) -> ((D & E) -> F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(E | F) -> (~E & ~F),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~F & ~A) -> ~(F | A),True,6,0.0,True,6,0.0,True,7,0.0,True,7,0.0
+datasets/medium.txt,~(A & B) -> (~A | ~B),True,6,0.0,True,6,0.001416921615600586,True,6,0.0,True,6,0.0
+datasets/medium.txt,((B | C) & ~B) -> C,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(C -> D) -> (~D -> ~C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((D -> E) & (F -> A)) -> ((D & F) -> (E & A)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((E -> A) & (F -> A)) -> ((E | F) -> A),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F & A) -> B) -> (F -> (A -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & B) -> (B & A),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(B | C) -> (C | B),True,3,0.0,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(C -> D) -> ((D -> E) -> (C -> E)),True,5,0.0,True,5,0.0,True,5,0.001169443130493164,True,5,0.0
+datasets/medium.txt,(D & (E | F)) -> ((D & E) | (D & F)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(E | (F & A)) -> ((E | F) & (E | A)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((F -> A) & (F -> B)) -> (F -> (A & B)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(A -> (B -> C)) -> ((A & B) -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,~(B | C) -> (~B & ~C),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,(~C & ~D) -> ~(C | D),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,~(D & E) -> (~D | ~E),True,6,0.0,True,6,0.0,True,6,0.0,True,6,0.0
+datasets/medium.txt,((E | F) & ~E) -> F,True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(F -> A) -> (~A -> ~F),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,((A -> B) & (C -> D)) -> ((A & C) -> (B & D)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,((B -> D) & (C -> D)) -> ((B | C) -> D),True,6,0.0,True,6,0.0,True,8,0.0,True,8,0.0
+datasets/medium.txt,((C & D) -> E) -> (C -> (D -> E)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(D & E) -> (E & D),True,4,0.0,True,4,0.0,True,4,0.0,True,4,0.0
+datasets/medium.txt,(E | F) -> (F | E),True,3,0.0013823509216308594,True,3,0.0,True,3,0.0,True,3,0.0
+datasets/medium.txt,(F -> A) -> ((A -> B) -> (F -> B)),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/medium.txt,(A & (B | C)) -> ((A & B) | (A & C)),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0
+datasets/medium.txt,(B | (C & D)) -> ((B | C) & (B | D)),True,8,0.0,True,8,0.0,True,8,0.0,True,8,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0009980201721191406
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0010025501251220703,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0009925365447998047,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0010027885437011719,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0009992122650146484,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0009975433349609375,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0009968280792236328,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0010027885437011719,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0010001659393310547,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.001001119613647461
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0009992122650146484,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.001001596450805664,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0010044574737548828,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0010187625885009766,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0011646747589111328,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0010068416595458984,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0010178089141845703
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0010051727294921875,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.000995635986328125,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0011026859283447266,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0009992122650146484
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0009970664978027344,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0010142326354980469,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.001439809799194336,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0009982585906982422,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0009987354278564453,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0009965896606445312,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0010018348693847656,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0009980201721191406,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0014493465423583984,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0009970664978027344
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0010018348693847656,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0010023117065429688,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0009984970092773438,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0010037422180175781
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0009965896606445312,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0009982585906982422,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0009999275207519531,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0010051727294921875,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.001125335693359375
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0010006427764892578,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0011992454528808594,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0010001659393310547,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0010001659393310547,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0010106563568115234,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0010080337524414062,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(c),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(a) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(b) -> S(b)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(a) -> (P(a) | Q(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(c) -> (Q(c) -> R(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(c)) -> P(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(b)) -> Q(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(b) -> ~Q(b)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(b),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(c) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(a) -> S(a)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(c) -> (P(c) | Q(c))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0009996891021728516,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(b) -> (Q(b) -> R(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(b)) -> P(b),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(a)) -> Q(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(a) -> ~Q(a)),False,4,0.0,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x P(x) -> P(a),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,Q(b) -> exists y Q(y),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall x (R(x) -> S(x)) -> (R(c) -> S(c)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y S(y)) -> forall y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) & Q(x)) -> forall x P(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y Q(y) & forall y R(y)) -> forall y (Q(y) & R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) & S(x)) -> exists x R(x),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,forall y (S(y) -> (P(y) | Q(y))) -> (S(b) -> (P(b) | Q(b))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & exists x P(x)) -> exists x Q(x),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (forall y Q(y) -> forall y R(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,exists x (R(x) | S(x)) -> (exists x R(x) | exists x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(exists y S(y) & forall y (S(y) -> P(y))) -> exists y P(y),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (P(x) -> (Q(x) -> R(x))) -> (P(a) -> (Q(a) -> R(a))),False,3,0.0,False,3,0.0,False,3,0.0,False,3,0.0
+datasets/hard.txt,(forall y (Q(y) -> R(y)) & forall y (R(y) -> S(y))) -> forall y (Q(y) -> S(y)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall x (R(x) & (S(x) | P(x))) -> forall x ((R(x) & S(x)) | (R(x) & P(x))),False,1,0.0,False,1,0.0,False,1,0.0,False,1,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & S(a)) -> P(a),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall x (P(x) -> Q(x)) & P(c)) -> Q(c),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,forall y (Q(y) -> R(y)) -> (~R(c) -> ~Q(c)),False,4,0.0010013580322265625,False,4,0.0,False,4,0.0,False,4,0.0
+datasets/hard.txt,forall x (R(x) -> (S(x) & P(x))) -> (forall x R(x) -> forall x S(x)),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,(forall y (S(y) -> P(y)) & forall y (Q(y) -> R(y))) -> forall y ((S(y) & Q(y)) -> (P(y) & R(y))),False,2,0.0,False,2,0.0,False,2,0.0,False,2,0.0
+datasets/hard.txt,((A -> B) & (B -> C)) -> (A -> C),True,5,0.0,True,5,0.0,True,5,0.0,True,5,0.0
+datasets/hard.txt,((A -> B) & (B -> C) & (C -> D)) -> (A -> D),True,8,0.0,True,8,0.0,True,7,0.0,True,7,0.0
+datasets/hard.txt,((A & B) -> A),True,2,0.0,True,2,0.0,True,2,0.0,True,2,0.0
+datasets/hard.txt,((A & (B | C)) -> ((A & B) | (A & C))),True,10,0.0,True,10,0.0,True,10,0.0,True,10,0.0

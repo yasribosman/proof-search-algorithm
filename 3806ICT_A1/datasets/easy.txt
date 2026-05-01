@@ -1,0 +1,505 @@
+# The easy dataset contains simple propositional formulas with minimal nesting. It mainly tests identity, conjunction elimination, conjunction commutation, disjunction introduction, double negation, and basic implication handling. Duplicates and repeated patterns are included intentionally so improvements such as duplicate detection and rule ordering can be measured.
+
+A & B
+A -> B
+(A | B)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B
+~~C -> C
+D -> (E -> D)
+(E & F) -> (E | A)
+F -> (F & F)
+A -> A
+B & C -> B
+C & D -> D
+D -> D | E
+F -> E | F
+F & A -> A & F
+A | B -> B | A
+B -> ~~B

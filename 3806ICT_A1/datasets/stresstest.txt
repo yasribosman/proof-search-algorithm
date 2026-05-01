@@ -1,0 +1,12 @@
+# This dataset contains highly branching and deep nested formulas to evaluate the algorithms performance under complex situations
+
+((A | B) & (A | B)) -> (A | B)
+((A | B) & (A | B) & (A | B)) -> (A | B)
+((A -> B) & (A -> B) & A) -> B
+((A -> B) & (B -> C) & (C -> D) & A) -> D
+(((A & B) | (A & B)) -> A)
+((A & B) & (C & D)) -> (A & C)
+((A & B) & (C & D) & (E & F)) -> A
+((A | B) & (C | D) & (E | F)) -> (A | B)
+(((A | B) & (A | B)) & (A | B)) -> (A | B)
+((A -> B) & (A -> B) & (A -> B) & A) -> B
